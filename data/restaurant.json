@@ -1,0 +1,229 @@
+{
+  "restaurant": {
+    "id": "rest_001",
+    "name": "Papa's Pizza",
+    "logo": "🍕",
+    "tagline": "Pizza • Pasta • Drinks",
+    "categories": ["Pizza", "Pasta", "Drinks", "Burgers", "Chicken"],
+    "rating": 4.8,
+    "reviewCount": 358,
+    "isOpen": true,
+    "deliveryTime": 25,
+    "minOrder": 10.00,
+    "deliveryFee": 2.99,
+    "taxRate": 0.10
+  },
+  "products": [
+    {
+      "id": "prod_001",
+      "name": "Kimci BBQ Chicken",
+      "category": "Pizza",
+      "basePrice": 19.99,
+      "emoji": "🍕",
+      "bgColor": "#FFF3E0",
+      "accentColor": "#F57C00",
+      "description": "Spicy kimchi base, BBQ chicken, mozzarella, green onions, sesame seeds",
+      "ingredients": ["Kimchi Sauce", "BBQ Chicken", "Mozzarella", "Green Onions", "Sesame"],
+      "sizes": [
+        { "id": "s", "label": "Small 9.5\"", "price": 10.99 },
+        { "id": "m", "label": "Medium 11.5\"", "price": 15.99 },
+        { "id": "l", "label": "Large 13.5\"", "price": 19.99 }
+      ],
+      "addons": [
+        { "id": "extra_cheese", "label": "Extra Cheese", "price": 1.00 },
+        { "id": "chicken", "label": "Chicken", "price": 1.00 },
+        { "id": "mushrooms", "label": "Mushrooms", "price": 0.75 },
+        { "id": "jalapenos", "label": "Jalapeños", "price": 0.50 }
+      ]
+    },
+    {
+      "id": "prod_002",
+      "name": "Peri-Peri",
+      "category": "Pizza",
+      "basePrice": 19.99,
+      "emoji": "🌶️",
+      "bgColor": "#FCE4EC",
+      "accentColor": "#C62828",
+      "description": "Peri-peri sauce, grilled chicken, red peppers, onions, coriander",
+      "ingredients": ["Peri-Peri Sauce", "Grilled Chicken", "Red Peppers", "Onions", "Coriander"],
+      "sizes": [
+        { "id": "s", "label": "Small 9.5\"", "price": 10.99 },
+        { "id": "m", "label": "Medium 11.5\"", "price": 15.99 },
+        { "id": "l", "label": "Large 13.5\"", "price": 19.99 }
+      ],
+      "addons": [
+        { "id": "extra_cheese", "label": "Extra Cheese", "price": 1.00 },
+        { "id": "chicken", "label": "Chicken", "price": 1.00 },
+        { "id": "extra_sauce", "label": "Extra Sauce", "price": 0.50 }
+      ]
+    },
+    {
+      "id": "prod_003",
+      "name": "Italian Supreme",
+      "category": "Pizza",
+      "basePrice": 19.99,
+      "emoji": "🧀",
+      "bgColor": "#FFFDE7",
+      "accentColor": "#F9A825",
+      "description": "Pizza Sauce, Tomato, Green Pepper, Black Olives, Beef Pepperoni, Parsley, Sun Dried Tomato, Mozzarella Cheese",
+      "ingredients": ["Pizza Sauce", "Tomato", "Green Pepper", "Black Olives", "Beef Pepperoni", "Parsley", "Sun Dried Tomato", "Mozzarella"],
+      "sizes": [
+        { "id": "s", "label": "Small 9.5\"", "price": 10.99 },
+        { "id": "m", "label": "Medium 11.5\"", "price": 15.99 },
+        { "id": "l", "label": "Large 13.5\"", "price": 19.99 }
+      ],
+      "addons": [
+        { "id": "extra_cheese", "label": "Extra Cheese", "price": 1.00 },
+        { "id": "chicken", "label": "Chicken", "price": 1.00 },
+        { "id": "olives", "label": "Extra Olives", "price": 0.75 },
+        { "id": "pepperoni", "label": "Extra Pepperoni", "price": 1.50 }
+      ]
+    },
+    {
+      "id": "prod_004",
+      "name": "Truffle Margherita",
+      "category": "Pizza",
+      "basePrice": 22.99,
+      "emoji": "🫒",
+      "bgColor": "#E8F5E9",
+      "accentColor": "#2E7D32",
+      "description": "Truffle oil, fresh mozzarella, cherry tomatoes, fresh basil, sea salt flakes",
+      "ingredients": ["Truffle Oil", "Fresh Mozzarella", "Cherry Tomatoes", "Fresh Basil", "Sea Salt"],
+      "sizes": [
+        { "id": "s", "label": "Small 9.5\"", "price": 12.99 },
+        { "id": "m", "label": "Medium 11.5\"", "price": 17.99 },
+        { "id": "l", "label": "Large 13.5\"", "price": 22.99 }
+      ],
+      "addons": [
+        { "id": "extra_truffle", "label": "Extra Truffle", "price": 2.00 },
+        { "id": "prosciutto", "label": "Prosciutto", "price": 2.50 },
+        { "id": "arugula", "label": "Arugula", "price": 0.75 }
+      ]
+    },
+    {
+      "id": "prod_005",
+      "name": "Spaghetti Carbonara",
+      "category": "Pasta",
+      "basePrice": 14.99,
+      "emoji": "🍝",
+      "bgColor": "#FFF8E1",
+      "accentColor": "#FF8F00",
+      "description": "Creamy carbonara sauce, crispy pancetta, aged parmesan, cracked black pepper, rich egg yolk",
+      "ingredients": ["Carbonara Sauce", "Pancetta", "Parmesan", "Black Pepper", "Egg Yolk"],
+      "sizes": [
+        { "id": "s", "label": "Small Portion", "price": 9.99 },
+        { "id": "m", "label": "Regular Portion", "price": 14.99 },
+        { "id": "l", "label": "Large Portion", "price": 18.99 }
+      ],
+      "addons": [
+        { "id": "extra_pancetta", "label": "Extra Pancetta", "price": 1.50 },
+        { "id": "extra_parmesan", "label": "Extra Parmesan", "price": 1.00 },
+        { "id": "garlic_bread", "label": "Garlic Bread", "price": 2.00 }
+      ]
+    },
+    {
+      "id": "prod_006",
+      "name": "Penne Arrabbiata",
+      "category": "Pasta",
+      "basePrice": 12.99,
+      "emoji": "🌶️",
+      "bgColor": "#FFEBEE",
+      "accentColor": "#B71C1C",
+      "description": "Fiery tomato sauce, roasted garlic, red chilli flakes, fresh basil, aged parmesan",
+      "ingredients": ["Spicy Tomato Sauce", "Garlic", "Red Chilli", "Fresh Basil", "Parmesan"],
+      "sizes": [
+        { "id": "s", "label": "Small Portion", "price": 8.99 },
+        { "id": "m", "label": "Regular Portion", "price": 12.99 },
+        { "id": "l", "label": "Large Portion", "price": 16.99 }
+      ],
+      "addons": [
+        { "id": "chicken", "label": "Grilled Chicken", "price": 2.00 },
+        { "id": "extra_chilli", "label": "Extra Chilli", "price": 0.50 },
+        { "id": "garlic_bread", "label": "Garlic Bread", "price": 2.00 }
+      ]
+    },
+    {
+      "id": "prod_007",
+      "name": "Coca-Cola",
+      "category": "Drinks",
+      "basePrice": 2.99,
+      "emoji": "🥤",
+      "bgColor": "#FFEBEE",
+      "accentColor": "#C62828",
+      "description": "Classic Coca-Cola, ice cold and refreshing",
+      "ingredients": ["Coca-Cola"],
+      "sizes": [
+        { "id": "s", "label": "Small 330ml", "price": 1.99 },
+        { "id": "m", "label": "Medium 500ml", "price": 2.99 },
+        { "id": "l", "label": "Large 1.5L", "price": 4.99 }
+      ],
+      "addons": [
+        { "id": "ice", "label": "Extra Ice", "price": 0.00 },
+        { "id": "lemon", "label": "Lemon Slice", "price": 0.25 }
+      ]
+    },
+    {
+      "id": "prod_008",
+      "name": "Lemonade",
+      "category": "Drinks",
+      "basePrice": 3.49,
+      "emoji": "🍋",
+      "bgColor": "#FFFDE7",
+      "accentColor": "#F57F17",
+      "description": "Fresh squeezed lemonade with mint and sparkling water",
+      "ingredients": ["Fresh Lemon", "Mint", "Sparkling Water", "Sugar"],
+      "sizes": [
+        { "id": "s", "label": "Small 330ml", "price": 2.49 },
+        { "id": "m", "label": "Medium 500ml", "price": 3.49 },
+        { "id": "l", "label": "Large 750ml", "price": 4.99 }
+      ],
+      "addons": [
+        { "id": "extra_mint", "label": "Extra Mint", "price": 0.00 },
+        { "id": "ginger", "label": "Ginger Shot", "price": 0.75 }
+      ]
+    },
+    {
+      "id": "prod_009",
+      "name": "Classic Burger",
+      "category": "Burgers",
+      "basePrice": 12.99,
+      "emoji": "🍔",
+      "bgColor": "#FFF3E0",
+      "accentColor": "#E65100",
+      "description": "Juicy beef patty, fresh lettuce, tomato, pickles, house special sauce, toasted brioche bun",
+      "ingredients": ["Beef Patty", "Lettuce", "Tomato", "Pickles", "Special Sauce", "Brioche Bun"],
+      "sizes": [
+        { "id": "s", "label": "Single Patty", "price": 9.99 },
+        { "id": "m", "label": "Double Patty", "price": 12.99 },
+        { "id": "l", "label": "Triple Patty", "price": 15.99 }
+      ],
+      "addons": [
+        { "id": "extra_cheese", "label": "Extra Cheese", "price": 1.00 },
+        { "id": "bacon", "label": "Bacon", "price": 1.50 },
+        { "id": "fries", "label": "Fries", "price": 2.50 },
+        { "id": "coleslaw", "label": "Coleslaw", "price": 1.50 }
+      ]
+    },
+    {
+      "id": "prod_010",
+      "name": "Crispy Chicken",
+      "category": "Chicken",
+      "basePrice": 10.99,
+      "emoji": "🍗",
+      "bgColor": "#FFF8E1",
+      "accentColor": "#F57C00",
+      "description": "Golden crispy fried chicken, creamy coleslaw, house pickles, honey mustard dipping sauce",
+      "ingredients": ["Crispy Chicken", "Coleslaw", "Pickles", "Honey Mustard"],
+      "sizes": [
+        { "id": "s", "label": "3 Pieces", "price": 7.99 },
+        { "id": "m", "label": "6 Pieces", "price": 10.99 },
+        { "id": "l", "label": "9 Pieces", "price": 13.99 }
+      ],
+      "addons": [
+        { "id": "extra_sauce", "label": "Extra Sauce", "price": 0.50 },
+        { "id": "fries", "label": "Fries", "price": 2.50 },
+        { "id": "coleslaw", "label": "Coleslaw", "price": 1.50 }
+      ]
+    }
+  ]
+}
